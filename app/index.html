@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday Deal Finder — Real deals, checked 27 Nov 2026</title>
+<meta name="description" content="37 real Black Friday and Cyber Monday deals, each with its store, sale price, usual price, discount, store link and check time. Search and filter by category, store and discount.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <p class="eyebrow">Black Friday · Cyber Monday</p>
+    <h1>Black Friday Deal Finder</h1>
+    <p class="tagline">Real deals only. Every price below was shown by the source named on its card — no invented products, prices or links. The discount on each card is worked out from its two prices.</p>
+    <p class="checked-line">Prices checked <strong class="checked-time"></strong>. Confirm the price at the store before you buy — sale prices move fast.</p>
+  </div>
+</header>
+
+<form class="controls" id="filters" aria-label="Search and filter deals">
+  <div class="field">
+    <label for="search">Search deals</label>
+    <input type="search" id="search" name="search" placeholder="Try “headphones”, “TV” or “LEGO”" autocomplete="off">
+  </div>
+  <div class="field">
+    <label for="category">Category</label>
+    <select id="category" name="category">
+      <option value="all">All categories</option>
+      <option>Electronics</option>
+      <option>Home &amp; Kitchen</option>
+      <option>Toys &amp; Games</option>
+      <option>Beauty</option>
+      <option>Fashion</option>
+    </select>
+  </div>
+  <div class="field">
+    <label for="store">Store</label>
+    <select id="store" name="store">
+      <option value="all">All stores</option>
+      <option>Amazon</option>
+      <option>Best Buy</option>
+      <option>Target</option>
+      <option>Walmart</option>
+      <option>Kohl's</option>
+      <option>Macy's</option>
+      <option>Sephora</option>
+    </select>
+  </div>
+  <div class="field">
+    <label for="min-discount">Minimum discount</label>
+    <select id="min-discount" name="min-discount">
+      <option value="0">Any discount</option>
+      <option value="20">20% off or more</option>
+      <option value="30">30% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+  </div>
+  <div class="field">
+    <label for="sort">Sort by</label>
+    <select id="sort" name="sort">
+      <option value="discount">Biggest discount</option>
+      <option value="saving">Biggest saving ($)</option>
+      <option value="price-low">Lowest price</option>
+      <option value="price-high">Highest price</option>
+    </select>
+  </div>
+  <div class="field">
+    <button type="button" id="clear-filters">Clear all filters</button>
+  </div>
+</form>
+
+<div class="count-row">
+  <p id="result-count" role="status" aria-live="polite">Showing 37 of 37 deals</p>
+</div>
+
+<section class="compare" aria-label="Same product at two stores">
+  <div class="compare-box">
+    <strong>Same product, two stores — compare before you buy</strong>
+    <p>Bose QuietComfort headphones: Amazon $167.00 vs Target $169.99 — Amazon wins by $2.99.</p>
+    <p>Beats Studio Pro headphones: Walmart $99.00 vs Amazon $149.00 — Walmart wins by $50.00.</p>
+  </div>
+</section>
+
+<main>
+  <div class="grid" id="deal-grid"></div>
+  <div class="empty" id="empty-state" hidden>
+    <h2>No deals match those filters</h2>
+    <p>Nothing here is broken — your search and filters just match no deal on this page. Try a shorter search word, or clear the filters to see all 37 deals again.</p>
+    <button type="button" id="empty-clear">Clear all filters</button>
+  </div>
+  <noscript><p>Enable JavaScript to search and filter the deals. The deal list needs JavaScript to run.</p></noscript>
+</main>
+
+<section class="method" aria-label="How these deals were checked">
+  <div class="method-box">
+    <h2>How these deals were checked</h2>
+    <p>Each deal was found in a published Black Friday roundup or ad scan that named the store and showed both prices, and re-read on <span class="checked-time"></span>. The verdict on each card is honest: “Strong deal” means half off or more, “Good price” 30–49% off, “Modest cut” 15–29% off, and “Small cut” under 15% — with the evidence written on the card, including where a bigger cut exists at another store.</p>
+    <ul>
+      <li>37 deals · 7 stores (Amazon, Best Buy, Target, Walmart, Kohl's, Macy's, Sephora) · 5 categories.</li>
+      <li>Discounts are computed from the sale and usual prices — if the two prices do not add up, the deal is not listed.</li>
+      <li>Store links go to the store's own search page for the exact product named on the card.</li>
+      <li>This page loads nothing from the network. All deal data lives in its own files.</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <p>Prices and availability change during Black Friday week. Always confirm the final price at the store before buying. Store names belong to their owners; this finder is an independent list.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
